@@ -12,7 +12,7 @@
 
 ## Graphics
 
-- [[Shockwave Flash (SWF)]]
+- [[Shockwave Flash Movie (SWF)]]
 - [[Texture Graphics Array (TGA)]]
 - [[Cinematic Files (USM)]]
 
