@@ -8,6 +8,9 @@ This is used for animation like triggering the Gacha, popups and daily events.
 
 A copy of the SWF File Format specification can be found [here](https://archive.org/details/swf-file-format-spec/mode/2up) on Archive.org.
 
+## Tools
+
+[SwfDotNet](https://github.com/lvaleriu/SwfDecompiler/tree/master) has proved very useful in listing contents and decompiling the assets.
 
 ## Referenced Datatypes
 ### RECT
