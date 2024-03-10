@@ -19,12 +19,12 @@ Welcome to the AphroditeServerWiki wiki!
 * DDS
 * BLF
 * XML
-* CEF
-* EVF
+* [[Camera Event File (CEF)|Camera Event File (CEF)]]
+* [[Environment Variables (EVF)|Environment Variables (EVF)]]
 * INI
-* [NavMesh File](NavMesh (NMF) File)
+* [[NavMesh File (NMF)|NavMesh (NMF) File]]
 * NPF
-* TPN
+* [[Track Path Node (TPN)|Track Path Node (TPN)]]
 * SSF
 * SMF
 * NIF
@@ -68,11 +68,11 @@ Welcome to the AphroditeServerWiki wiki!
 * DDS
 * TTF
 * BAT
-* SWF
+* [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
 * GFX
 * XML
 * PNG
-* USM
+* [[Cinematic Files (USM)|Cinematic Files (USM)]]
 * EXE
 
 ## Weapon
