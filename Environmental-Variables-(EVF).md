@@ -2,7 +2,12 @@
 
 A file that contains what NIF files and animations are needed for a given map.
 
-The data is organised into blocks around specific NIF files
+The data is organised into blocks around specific NIF files. Each data block has sub strings believed to be related to specific animations. So far the unique strings are:
+* object
+* crack
+* debris
+
+Each data block seems to have set of zeroes padding the end ensuring a minimum size.
 
 ## Header
 
