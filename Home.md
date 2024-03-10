@@ -1,10 +1,58 @@
 # AphroditeServerWiki 
 Welcome to the AphroditeServerWiki wiki!
 
-## DB
+## Unique File Extensions
+* LMF
+* TXT
+* INI
+* ENC
+* SSF
+* BMP
+* NPF
+* SMF
+* UIF
+* [[Camera Event File (CEF)|Camera Event File (CEF)]]
+* MIF
+* XML
+* TAG
+* SWF
+* WFF
+* NTF
+* VMF
+* BLF
+* SMP
+* TTF
+* DDS
+* TDB
+* PNG
+* KFM
+* KF
+* IFL
+* NIF
+* GFX
+* [[Environment Variables (EVF)|Environment Variables (EVF)]]
+* PPF
+* [[NavMesh File (NMF)|NavMesh (NMF) File]]
+* EXE
+* tome
+* UDF
+* SPW
+* TPN
+* LPF
+* USM
+* WPF
+* BAT
+* TGA
+* scene
+* KEY
+* TSD
+* SDF
+
+## DAT Files
+### DB
 * TDB
 
-## Effects
+### Effects
 * NIF
 * TXT
 * DDS
@@ -14,7 +62,7 @@ Welcome to the AphroditeServerWiki wiki!
 * INI
 * IFL
 
-## Map
+### Map
 * TGA
 * DDS
 * BLF
@@ -46,22 +94,22 @@ Welcome to the AphroditeServerWiki wiki!
 * TXT
 * TAG
 
-## Model
+### Model
 * NIF
 * DDS
 * IFL
 * INI
 
-## Options
+### Options
 * INI
 * TXT
 * ENC
 * KEY
 
-## StringTable
+### StringTable
 * TXT
 
-## UI
+### UI
 * NIF
 * TXT
 * INI
@@ -75,14 +123,14 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Cinematic Files (USM)|Cinematic Files (USM)]]
 * EXE
 
-## Weapon
+### Weapon
 * DDS
 * NIF
 * IFL
 * INI
 
-## World
-* TPN
+### World
+* [[Track Path Node (TPN)|Track Path Node (TPN)]]
 * NIF
 * DDS
 * TGA
@@ -96,7 +144,7 @@ Welcome to the AphroditeServerWiki wiki!
 * BMP
 * TSD
 
-## WorldEnv
+### WorldEnv
 * DDS
 * TGA
 * NIF
