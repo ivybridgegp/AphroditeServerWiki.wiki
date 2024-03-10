@@ -22,7 +22,7 @@ Welcome to the AphroditeServerWiki wiki!
 * CEF
 * EVF
 * INI
-* [NavMesh (NMF) File](NavMesh (NMF) File)
+* [NavMesh File](NavMesh (NMF) File)
 * NPF
 * TPN
 * SSF
