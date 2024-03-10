@@ -30,7 +30,7 @@ Welcome to the AphroditeServerWiki wiki!
 * IFL
 * NIF
 * GFX
-* [[Environment Variables (EVF)|Environment Variables (EVF)]]
+* [[Environmental Variables (EVF)|Environment Variables (EVF)]]
 * PPF
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
 * EXE
@@ -68,7 +68,7 @@ Welcome to the AphroditeServerWiki wiki!
 * BLF
 * XML
 * [[Camera Event File (CEF)|Camera Event File (CEF)]]
-* [[Environment Variables (EVF)|Environment Variables (EVF)]]
+* [[Environmental Variables (EVF)|Environment Variables (EVF)]]
 * INI
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
 * NPF
