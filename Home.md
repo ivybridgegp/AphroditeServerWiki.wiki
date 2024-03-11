@@ -37,7 +37,7 @@ Welcome to the AphroditeServerWiki wiki!
 * tome
 * UDF
 * SPW
-* TPN
+* [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * LPF
 * USM
 * WPF
@@ -72,7 +72,7 @@ Welcome to the AphroditeServerWiki wiki!
 * INI
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
 * NPF
-* [[Track Path Node (TPN)|Track Path Node (TPN)]]
+* [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * SSF
 * SMF
 * NIF
@@ -130,7 +130,7 @@ Welcome to the AphroditeServerWiki wiki!
 * INI
 
 ### World
-* [[Track Path Node (TPN)|Track Path Node (TPN)]]
+* [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * NIF
 * DDS
 * TGA
