@@ -17,6 +17,7 @@
 - [[Cinematic Files (USM)]]
 - [[True Type Font (TTF)|True Type Font (TTF)]]
 - [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
+- [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 
 ## Data Files
 
