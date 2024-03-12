@@ -29,7 +29,7 @@ Welcome to the AphroditeServerWiki wiki!
 * KF
 * IFL
 * NIF
-* GFX
+* [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 * [[Environmental Variables (EVF)|Environmental Variables (EVF)]]
 * PPF
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
@@ -117,7 +117,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[True Type Font (TTF)|True Type Font (TTF)]]
 * BAT
 * [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
-* GFX
+* [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 * XML
 * PNG
 * [[Cinematic Files (USM)|Cinematic Files (USM)]]
