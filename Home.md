@@ -21,7 +21,7 @@ Welcome to the AphroditeServerWiki wiki!
 * VMF
 * BLF
 * SMP
-* TTF
+* [[True Type Font (TTF)|True Type Font (TTF)]]
 * DDS
 * TDB
 * PNG
@@ -114,7 +114,7 @@ Welcome to the AphroditeServerWiki wiki!
 * TXT
 * INI
 * DDS
-* TTF
+* [[True Type Font (TTF)|True Type Font (TTF)]]
 * BAT
 * [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
 * GFX
