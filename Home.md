@@ -22,7 +22,7 @@ Welcome to the AphroditeServerWiki wiki!
 * BLF
 * SMP
 * [[True Type Font (TTF)|True Type Font (TTF)]]
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * TDB
 * PNG
 * KFM
@@ -55,7 +55,7 @@ Welcome to the AphroditeServerWiki wiki!
 ### Effects
 * NIF
 * TXT
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * TGA
 * KFM
 * KF
@@ -64,7 +64,7 @@ Welcome to the AphroditeServerWiki wiki!
 
 ### Map
 * TGA
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * BLF
 * XML
 * [[Camera Event File (CEF)|Camera Event File (CEF)]]
@@ -96,7 +96,7 @@ Welcome to the AphroditeServerWiki wiki!
 
 ### Model
 * NIF
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * IFL
 * INI
 
@@ -113,7 +113,7 @@ Welcome to the AphroditeServerWiki wiki!
 * NIF
 * TXT
 * INI
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[True Type Font (TTF)|True Type Font (TTF)]]
 * BAT
 * [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
@@ -124,7 +124,7 @@ Welcome to the AphroditeServerWiki wiki!
 * EXE
 
 ### Weapon
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * NIF
 * IFL
 * INI
@@ -132,7 +132,7 @@ Welcome to the AphroditeServerWiki wiki!
 ### World
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * NIF
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * TGA
 * INI
 * LPF
@@ -145,7 +145,7 @@ Welcome to the AphroditeServerWiki wiki!
 * TSD
 
 ### WorldEnv
-* DDS
+* [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * TGA
 * NIF
 * IFL
