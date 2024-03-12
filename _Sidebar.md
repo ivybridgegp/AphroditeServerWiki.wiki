@@ -15,6 +15,8 @@
 - [[Shockwave Flash Movie (SWF)]]
 - [[Texture Graphics Array (TGA)]]
 - [[Cinematic Files (USM)]]
+- [[True Type Font (TTF)|True Type Font (TTF)]]
+- [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 
 ## Data Files
 
