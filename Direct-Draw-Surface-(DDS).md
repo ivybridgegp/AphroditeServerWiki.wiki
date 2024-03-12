@@ -1,0 +1,7 @@
+# DirectDraw Surface (DDS)
+
+From Wikipedia
+
+>The DirectDraw Surface container file format (uses the [filename extension](https://en.wikipedia.org/wiki/Filename_extension) DDS), is a [Microsoft](https://en.wikipedia.org/wiki/Microsoft) format for storing data [compressed](https://en.wikipedia.org/wiki/Data_compression) with the previously proprietary [S3 Texture Compression](https://en.wikipedia.org/wiki/S3_Texture_Compression) (S3TC) algorithm,[[2]](https://en.wikipedia.org/wiki/DirectDraw_Surface#cite_note-2) which can be decompressed in hardware by [GPUs](https://en.wikipedia.org/wiki/Graphics_processing_unit). This makes the format useful for storing graphical [textures](https://en.wikipedia.org/wiki/Texture_(computer_graphics)) and [cubic environment maps](https://en.wikipedia.org/wiki/Cube_mapping) as a [data file](https://en.wikipedia.org/wiki/Data_file), both compressed and uncompressed.[[3]](https://en.wikipedia.org/wiki/DirectDraw_Surface#cite_note-3) The [file extension](https://en.wikipedia.org/wiki/File_extension) for this data format is '.dds'.[[4]](https://en.wikipedia.org/wiki/DirectDraw_Surface#cite_note-4)
+
+Can be loaded using a range of different graphics libraries
