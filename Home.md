@@ -42,7 +42,7 @@ Welcome to the AphroditeServerWiki wiki!
 * USM
 * WPF
 * BAT
-* TGA
+* [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * scene
 * KEY
 * TSD
@@ -56,14 +56,14 @@ Welcome to the AphroditeServerWiki wiki!
 * NIF
 * TXT
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
-* TGA
+* [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * KFM
 * KF
 * INI
 * IFL
 
 ### Map
-* TGA
+* [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * BLF
 * XML
@@ -133,7 +133,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * NIF
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
-* TGA
+* [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * INI
 * LPF
 * IFL
@@ -146,6 +146,6 @@ Welcome to the AphroditeServerWiki wiki!
 
 ### WorldEnv
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
-* TGA
+* [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * NIF
 * IFL
