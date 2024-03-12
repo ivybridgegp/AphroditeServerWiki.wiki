@@ -18,6 +18,7 @@
 - [[True Type Font (TTF)|True Type Font (TTF)]]
 - [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 - [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
+- [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 
 ## Data Files
 
