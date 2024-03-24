@@ -20,6 +20,7 @@
 - [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 - [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 - [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
+- [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
 
 ## Data Files
 
