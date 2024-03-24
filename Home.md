@@ -35,7 +35,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
 * EXE
 * tome
-* UDF
+* [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
 * SPW
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * LPF
@@ -79,7 +79,7 @@ Welcome to the AphroditeServerWiki wiki!
 * WPF
 * VMF
 * LPF
-* UDF
+* [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
 * scene
 * tome
 * UIF
