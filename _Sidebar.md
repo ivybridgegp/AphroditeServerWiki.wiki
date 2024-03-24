@@ -9,6 +9,7 @@
 
 - [[NavMesh (NMF) File]]
 - [[Track Path Node (TPN) File]]
+- [[NavPath (NPF) File]]
 
 ## Graphics
 
