@@ -23,7 +23,7 @@ Welcome to the AphroditeServerWiki wiki!
 * SMP
 * [[True Type Font (TTF)|True Type Font (TTF)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
-* TDB
+* [[Table Database File (TDB)|Table Database File (TDB)]]
 * PNG
 * KFM
 * KF
@@ -50,7 +50,7 @@ Welcome to the AphroditeServerWiki wiki!
 
 ## DAT Files
 ### DB
-* TDB
+* [[Table Database File (TDB)|Table Database File (TDB)]]
 
 ### Effects
 * NIF
