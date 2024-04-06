@@ -28,7 +28,7 @@ Welcome to the AphroditeServerWiki wiki!
 * KFM
 * KF
 * IFL
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 * [[Environmental Variables (EVF)|Environmental Variables (EVF)]]
 * PPF
@@ -53,7 +53,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Table Database File (TDB)|Table Database File (TDB)]]
 
 ### Effects
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * TXT
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
@@ -75,7 +75,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * SSF
 * SMF
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * WPF
 * VMF
 * LPF
@@ -95,7 +95,7 @@ Welcome to the AphroditeServerWiki wiki!
 * TAG
 
 ### Model
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * IFL
 * INI
@@ -110,7 +110,7 @@ Welcome to the AphroditeServerWiki wiki!
 * TXT
 
 ### UI
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * TXT
 * INI
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
@@ -125,13 +125,13 @@ Welcome to the AphroditeServerWiki wiki!
 
 ### Weapon
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * IFL
 * INI
 
 ### World
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * INI
@@ -147,5 +147,5 @@ Welcome to the AphroditeServerWiki wiki!
 ### WorldEnv
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
-* NIF
+* [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * IFL
