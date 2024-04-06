@@ -44,3 +44,5 @@
 - [[Spawn Files (SPW)]]
 - [[Spawn Structure File (SSF)]]
 - [[Map Items (MIF)]]
+- [[World Effect FX (WFF)]]
+- [[Area Maker (VMF)]]
