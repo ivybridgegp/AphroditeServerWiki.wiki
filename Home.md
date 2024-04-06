@@ -12,7 +12,7 @@ Welcome to the AphroditeServerWiki wiki!
 * SMF
 * UIF
 * [[Camera Event File (CEF)|Camera Event File (CEF)]]
-* MIF
+* [[Map Items (MIF)|Map Items (MIF)]]
 * XML
 * TAG
 * SWF
@@ -88,7 +88,7 @@ Welcome to the AphroditeServerWiki wiki!
 * SDF
 * SPW
 * WFF
-* MIF
+* [[Map Items (MIF)|Map Items (MIF)]]
 * LMF
 * SMP
 * TXT
