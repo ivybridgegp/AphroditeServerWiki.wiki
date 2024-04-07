@@ -16,7 +16,7 @@ Welcome to the AphroditeServerWiki wiki!
 * XML
 * TAG
 * SWF
-* WFF
+* [[World Effect FX (WFF)|World Effect FX (WFF)]]
 * NTF
 * VMF
 * BLF
@@ -87,7 +87,7 @@ Welcome to the AphroditeServerWiki wiki!
 * NTF
 * SDF
 * SPW
-* WFF
+* [[World Effect FX (WFF)|World Effect FX (WFF)]]
 * [[Map Items (MIF)|Map Items (MIF)]]
 * LMF
 * SMP
