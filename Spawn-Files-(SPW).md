@@ -30,6 +30,31 @@ The contained data seems to be coordinates organised into XYZ position and XYZW 
 |W theta|float32|W rotation coordinate|
 
 ## Special Spawn Server
-
+### Structure
 |Name|Size|Description|
 |-|-|-|
+|Number of sections|uint32|Number of spawns in the file|
+|ID 1|Uint32|Block ID?|
+|ID 2|Uint32|Block ID?|
+|ID 3|Uint32|Block ID?|
+|ID 4|Uint32|Block ID?|
+|ID 5|Uint32|Block ID?|
+|ID 6|Uint32|Block ID?|
+|ID 7|Uint32|Block ID?|
+|ID 8|Uint32|Block ID?|
+|Coordinates|Series of CoordinatePairs|Series of Coordinate Pairs|
+|Tailing FF FF FF FF|series of uint32|8 blocks of FF FF FF FF that seem to terminate a block|
+
+IDs can be FF FF FF FF indicating they're not used
+
+One theory is that the IDs indicate some type of connection relationship.
+
+When the number of blocks is 1, only two IDs are used and they're both 0 indicating a relationship only to itself
+
+![image](https://github.com/ivybridgegp/AphroditeServerWiki/assets/25090988/3327c793-a563-4661-85b7-add7fdd6037c)
+
+When the number of blocks is 5, 6 Ids are used suggesting a connection to a root block with ID 0.
+
+![image](https://github.com/ivybridgegp/AphroditeServerWiki/assets/25090988/8ca13f17-5385-47f4-895e-7bd1a73d5274)
+
+The IDs referenced perhaps suggest distance?
