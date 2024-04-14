@@ -21,6 +21,7 @@
 - [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 - [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 - [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
+- [[PNG Image File (PNG)]]
 
 ## Data Files
 
