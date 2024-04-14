@@ -40,7 +40,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * LPF
 * USM
-* WPF
+* [[World Property File (WPF)|World Property File (WPF)]]
 * BAT
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * scene
@@ -76,7 +76,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Spawn Structure File (SSF)|Spawn Structure File (SSF)]]
 * SMF
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
-* WPF
+* [[World Property File (WPF)|World Property File (WPF)]]
 * VMF
 * LPF
 * [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
