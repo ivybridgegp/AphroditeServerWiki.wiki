@@ -45,7 +45,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * scene
 * KEY
-* [[Turret Shoot Data (TSD)|Turret Shoot Data (TSD)]]
+* [[Tutorial Shoot Data (TSD)|Tutorial Shoot Data (TSD)]]
 * SDF
 
 ## Incomplete or Problematic Basic Parsers
@@ -148,7 +148,7 @@ Welcome to the AphroditeServerWiki wiki!
 * XML
 * PPF
 * [[Bitmap Image (BMP)|Bitmap Image (BMP)]]
-* [[Turret Shoot Data (TSD)|Turret Shoot Data (TSD)]]
+* [[Tutorial Shoot Data (TSD)|Tutorial Shoot Data (TSD)]]
 
 ### WorldEnv
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
