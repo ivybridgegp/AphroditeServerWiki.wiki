@@ -15,7 +15,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Map Items (MIF)|Map Items (MIF)]]
 * XML
 * TAG
-* SWF
+* [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
 * [[World Effect FX (WFF)|World Effect FX (WFF)]]
 * [[NTF File|NTF File]]
 * VMF
