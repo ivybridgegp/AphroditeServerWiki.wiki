@@ -45,7 +45,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * scene
 * KEY
-* TSD
+* [[Turret Shoot Data (TSD)|Turret Shoot Data (TSD)]]
 * SDF
 
 ## DAT Files
@@ -83,7 +83,7 @@ Welcome to the AphroditeServerWiki wiki!
 * scene
 * tome
 * UIF
-* PPF
+* [[Project Files (PPF)|Project Files (PPF)]]
 * NTF
 * SDF
 * SPW
@@ -142,7 +142,7 @@ Welcome to the AphroditeServerWiki wiki!
 * XML
 * PPF
 * BMP
-* TSD
+* [[Turret Shoot Data (TSD)|Turret Shoot Data (TSD)]]
 
 ### WorldEnv
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
