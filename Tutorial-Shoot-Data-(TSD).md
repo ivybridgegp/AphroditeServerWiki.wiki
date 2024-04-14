@@ -1,4 +1,4 @@
-# Turret Shoot Data (TSD)
+# Tutorial Shoot Data (TSD)
 
 Name inferring the purpose is currently just a guess. Only occurs twice (TutShootBot1.tsd, TutShootBot.tsd) in the World.DAT file so the current guess is that it's used as a global reference for all maps.
 
