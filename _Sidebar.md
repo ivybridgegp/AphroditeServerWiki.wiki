@@ -30,6 +30,7 @@
 - [[Project Files (PPF)]]
 - [[Special Maneuver (SMF) File]]
 - [[World Property File (WPF)]]
+- [[Text File (TXT)]]
 
 ## Model Files
 - [[Kinematics File (KFM)]]
@@ -50,7 +51,6 @@
 
 ## Effects
 - [[Gamebryo Model File (NIF)]]
-- [[Text File (TXT)]]
 - [[Direct Draw Surface (DDS)]]
 - [[Truevision TGA (TGA)]]
 - KFM
