@@ -3,7 +3,7 @@ Welcome to the AphroditeServerWiki wiki!
 
 ## Unique File Extensions
 * LMF
-* TXT
+* [[Text File (TXT)|Text File (TXT)]]
 * INI
 * ENC
 * [[Spawn Structure File (SSF)|Spawn Structure File (SSF)]]
@@ -54,7 +54,7 @@ Welcome to the AphroditeServerWiki wiki!
 
 ### Effects
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
-* TXT
+* [[Text File (TXT)|Text File (TXT)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * KFM
@@ -91,7 +91,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Map Items (MIF)|Map Items (MIF)]]
 * LMF
 * SMP
-* TXT
+* [[Text File (TXT)|Text File (TXT)]]
 * TAG
 
 ### Model
@@ -102,16 +102,16 @@ Welcome to the AphroditeServerWiki wiki!
 
 ### Options
 * INI
-* TXT
+* [[Text File (TXT)|Text File (TXT)]]
 * ENC
 * KEY
 
 ### StringTable
-* TXT
+* [[Text File (TXT)|Text File (TXT)]]
 
 ### UI
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
-* TXT
+* [[Text File (TXT)|Text File (TXT)]]
 * INI
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[True Type Font (TTF)|True Type Font (TTF)]]
@@ -137,7 +137,7 @@ Welcome to the AphroditeServerWiki wiki!
 * INI
 * LPF
 * [[IFL File|IFL File]]
-* TXT
+* [[Text File (TXT)|Text File (TXT)]]
 * BLF
 * XML
 * PPF
