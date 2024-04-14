@@ -1,1 +1,1 @@
-List of local !(Direct Draw Surface (DDS)[Direct Draw Surface (DDS)] files
+List of local [[Direct Draw Surface (DDS)]] files
