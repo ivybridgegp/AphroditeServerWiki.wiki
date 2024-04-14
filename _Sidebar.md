@@ -55,5 +55,5 @@
 - [[Truevision TGA (TGA)]]
 - KFM
 - KF
-INI
-IFL
+- INI
+- IFL
