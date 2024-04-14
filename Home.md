@@ -17,7 +17,7 @@ Welcome to the AphroditeServerWiki wiki!
 * TAG
 * SWF
 * [[World Effect FX (WFF)|World Effect FX (WFF)]]
-* NTF
+* [[NTF File|NTF File]]
 * VMF
 * BLF
 * SMP
