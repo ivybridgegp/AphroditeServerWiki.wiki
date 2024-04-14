@@ -49,4 +49,11 @@
 - [[Road Manager (LMF)]]
 
 ## Effects
-- [[IFL Files]]
+- [[Gamebryo Model File (NIF)]]
+- TXT
+- [[Direct Draw Surface (DDS)]]
+- [[Truevision TGA (TGA)]]
+- KFM
+- KF
+INI
+IFL
