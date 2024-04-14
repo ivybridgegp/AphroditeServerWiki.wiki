@@ -77,7 +77,7 @@ Each block is 0xF4 bytes long
 |-|-|-|
 |ID|uint32|Block ID|
 |NIF Model Name|null terminated string|NIF Model name|
-|Data|0x41 bytes|Data at top of block|
+|Data|0x50 - NIF Model Name length bytes|Data at top of block|
 |Sub blocks|5 WPFBlock|Sub blocks associated with specific model modes?|
 
 Each block of data has subsections with strings like glass, glass crack, glass debris etc.
