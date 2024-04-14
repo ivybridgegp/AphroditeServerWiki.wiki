@@ -9,6 +9,8 @@ Currently only the first data section (which seems to be a series of coordinates
 |Header|uint32||
 |Max ID|uint32|Max coordinate node ID|
 
+You load the file by iterating through the nodes until you've finished loading the one with the maxID.
+
 ## Coordinate Node
 
 |Name|Size|Description|
