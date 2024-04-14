@@ -48,6 +48,12 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Turret Shoot Data (TSD)|Turret Shoot Data (TSD)]]
 * SDF
 
+## Incomplete or Problematic Basic Parsers
+* KFM
+* NIF
+* WPF
+* SMF
+
 ## DAT Files
 ### DB
 * [[Table Database File (TDB)|Table Database File (TDB)]]
