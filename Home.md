@@ -60,7 +60,7 @@ Welcome to the AphroditeServerWiki wiki!
 * KFM
 * KF
 * INI
-* IFL
+* [[IFL File|IFL File]]
 
 ### Map
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
@@ -97,7 +97,7 @@ Welcome to the AphroditeServerWiki wiki!
 ### Model
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
-* IFL
+* [[IFL File|IFL File]]
 * INI
 
 ### Options
@@ -126,7 +126,7 @@ Welcome to the AphroditeServerWiki wiki!
 ### Weapon
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
-* IFL
+* [[IFL File|IFL File]]
 * INI
 
 ### World
@@ -136,7 +136,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * INI
 * LPF
-* IFL
+* [[IFL File|IFL File]]
 * TXT
 * BLF
 * XML
@@ -148,4 +148,4 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
-* IFL
+* [[IFL File|IFL File]]
