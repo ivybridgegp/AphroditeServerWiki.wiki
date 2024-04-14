@@ -24,7 +24,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[True Type Font (TTF)|True Type Font (TTF)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Table Database File (TDB)|Table Database File (TDB)]]
-* PNG
+* [[PNG Image File (PNG)|PNG Image File (PNG)]]
 * KFM
 * KF
 * IFL
@@ -119,7 +119,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
 * [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 * XML
-* PNG
+* [[PNG Image File (PNG)|PNG Image File (PNG)]]
 * [[Cinematic Files (USM)|Cinematic Files (USM)]]
 * EXE
 
