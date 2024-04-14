@@ -6,7 +6,7 @@ Welcome to the AphroditeServerWiki wiki!
 * TXT
 * INI
 * ENC
-* SSF
+* [[Spawn Structure File (SSF)|Spawn Structure File (SSF)]]
 * BMP
 * NPF
 * SMF
@@ -73,7 +73,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
 * NPF
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
-* SSF
+* [[Spawn Structure File (SSF)|Spawn Structure File (SSF)]]
 * SMF
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * WPF
