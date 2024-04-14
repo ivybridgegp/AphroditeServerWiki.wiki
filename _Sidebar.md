@@ -28,7 +28,7 @@
 - [[Data Blocks (DAT)]]
 - [[NTF File]]
 - [[Project Files (PPF)]]
-- [[SMF File]]
+- [[Special Maneuver (SMF) File]]
 - [[World Property File (WPF)]]
 
 ## Model Files
