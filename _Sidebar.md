@@ -50,7 +50,7 @@
 
 ## Effects
 - [[Gamebryo Model File (NIF)]]
-- TXT
+- [[Text File (TXT)]]
 - [[Direct Draw Surface (DDS)]]
 - [[Truevision TGA (TGA)]]
 - KFM
