@@ -8,7 +8,7 @@ Welcome to the AphroditeServerWiki wiki!
 * ENC
 * [[Spawn Structure File (SSF)|Spawn Structure File (SSF)]]
 * BMP
-* NPF
+* [[NavPath (NPF) File|NavPath (NPF) File]]
 * SMF
 * UIF
 * [[Camera Event File (CEF)|Camera Event File (CEF)]]
@@ -71,7 +71,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Environmental Variables (EVF)|Environmental Variables (EVF)]]
 * INI
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
-* NPF
+* [[NavPath (NPF) File|NavPath (NPF) File]]
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * [[Spawn Structure File (SSF)|Spawn Structure File (SSF)]]
 * SMF
