@@ -70,6 +70,9 @@ END		0x2e0
 |Blocks|List of WPFBlockList|Blocks of data|
 
 ### WPFBlockList
+
+Each block is 0xF4 bytes long
+
 |Data|Size|Description|
 |-|-|-|
 |ID|uint32|Block ID|
