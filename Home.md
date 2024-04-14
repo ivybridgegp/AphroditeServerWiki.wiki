@@ -7,7 +7,7 @@ Welcome to the AphroditeServerWiki wiki!
 * INI
 * ENC
 * [[Spawn Structure File (SSF)|Spawn Structure File (SSF)]]
-* [Bitmap Image (BMP)|Bitmap Image (BMP)]]
+* [[Bitmap Image (BMP)|Bitmap Image (BMP)]]
 * [[NavPath (NPF) File|NavPath (NPF) File]]
 * SMF
 * UIF
@@ -147,7 +147,7 @@ Welcome to the AphroditeServerWiki wiki!
 * BLF
 * XML
 * PPF
-* [Bitmap Image (BMP)|Bitmap Image (BMP)]]
+* [[Bitmap Image (BMP)|Bitmap Image (BMP)]]
 * [[Turret Shoot Data (TSD)|Turret Shoot Data (TSD)]]
 
 ### WorldEnv
