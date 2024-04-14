@@ -31,7 +31,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 * [[Environmental Variables (EVF)|Environmental Variables (EVF)]]
-* PPF
+* [[Project Files (PPF)|Project Files (PPF)]]
 * [[NavMesh File (NMF)|NavMesh (NMF) File]]
 * EXE
 * tome
