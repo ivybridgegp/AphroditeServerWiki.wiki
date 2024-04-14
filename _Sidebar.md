@@ -39,7 +39,7 @@
 - [[Gamebryo Model File (NIF)]]
 - [[Sound Bank (FSB)]]
 - [[Sound Data File (SDF)]]
-- [[Turret Shoot Data (TSD)]]
+- [[Tutorial Shoot Data (TSD)]]
 
 ## Map Files
 - [[Camera Event File (CEF)]]
