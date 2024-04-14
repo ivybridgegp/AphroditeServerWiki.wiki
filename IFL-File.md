@@ -1,0 +1,1 @@
+List of local [Direct Draw Surface (DDS)]
