@@ -36,7 +36,7 @@ Welcome to the AphroditeServerWiki wiki!
 * EXE
 * tome
 * [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
-* SPW
+* [[Spawn Files (SPW)|Spawn Files (SPW)]]
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * LPF
 * USM
@@ -86,7 +86,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Project Files (PPF)|Project Files (PPF)]]
 * NTF
 * SDF
-* SPW
+* [[Spawn Files (SPW)|Spawn Files (SPW)]]
 * [[World Effect FX (WFF)|World Effect FX (WFF)]]
 * [[Map Items (MIF)|Map Items (MIF)]]
 * LMF
