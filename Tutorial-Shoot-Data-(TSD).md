@@ -33,21 +33,18 @@ Each event block has 4 pairs of (guessing) position and rotation. Does this sugg
 |RX1|float32|X Rotation of event|
 |RY1|float32|Y Rotation of event|
 |RZ1|float32|Z Rotation of event|
-
 |PX2|float32|X Position of event|
 |PY2|float32|Y Position of event|
 |PZ2|float32|Z Position of event|
 |RX2|float32|X Rotation of event|
 |RY2|float32|Y Rotation of event|
 |RZ2|float32|Z Rotation of event|
-
 |PX3|float32|X Position of event|
 |PY3|float32|Y Position of event|
 |PZ3|float32|Z Position of event|
 |RX3|float32|X Rotation of event|
 |RY3|float32|Y Rotation of event|
 |RZ3|float32|Z Rotation of event|
-
 |PX4|float32|X Position of event|
 |PY4|float32|Y Position of event|
 |PZ4|float32|Z Position of event|
