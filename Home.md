@@ -13,7 +13,7 @@ Welcome to the AphroditeServerWiki wiki!
 * UIF
 * [[Camera Event File (CEF)|Camera Event File (CEF)]]
 * [[Map Items (MIF)|Map Items (MIF)]]
-* XML
+* [[Extensible Markup Language (XML)|Extensible Markup Language (XML)]]
 * TAG
 * [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
 * [[World Effect FX (WFF)|World Effect FX (WFF)]]
@@ -72,7 +72,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * BLF
-* XML
+* [[Extensible Markup Language (XML)|Extensible Markup Language (XML)]]
 * [[Camera Event File (CEF)|Camera Event File (CEF)]]
 * [[Environmental Variables (EVF)|Environmental Variables (EVF)]]
 * INI
@@ -145,7 +145,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[IFL File|IFL File]]
 * [[Text File (TXT)|Text File (TXT)]]
 * BLF
-* XML
+* [[Extensible Markup Language (XML)|Extensible Markup Language (XML)]]
 * PPF
 * [[Bitmap Image (BMP)|Bitmap Image (BMP)]]
 * [[Tutorial Shoot Data (TSD)|Tutorial Shoot Data (TSD)]]
