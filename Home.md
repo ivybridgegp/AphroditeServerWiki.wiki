@@ -38,7 +38,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
 * [[Spawn Files (SPW)|Spawn Files (SPW)]]
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
-* LPF
+* [[Light Probe Cloud (LPF)|Light Probe Cloud (LPF)]]
 * USM
 * [[World Property File (WPF)|World Property File (WPF)]]
 * BAT
@@ -84,7 +84,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * [[World Property File (WPF)|World Property File (WPF)]]
 * VMF
-* LPF
+* [[Light Probe Cloud (LPF)|Light Probe Cloud (LPF)]]
 * [[Umbra Data File (UDF)|Umbra Data File (UDF)]]
 * scene
 * tome
@@ -141,7 +141,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Direct Draw Surface (DDS)|Direct Draw Surface (DDS)]]
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
 * INI
-* LPF
+* [[Light Probe Cloud (LPF)|Light Probe Cloud (LPF)]]
 * [[IFL File|IFL File]]
 * [[Text File (TXT)|Text File (TXT)]]
 * BLF
