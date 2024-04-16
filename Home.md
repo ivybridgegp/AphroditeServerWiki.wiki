@@ -27,7 +27,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[PNG Image File (PNG)|PNG Image File (PNG)]]
 * KFM
 * KF
-* IFL
+* [[IFL File|IFL File]]
 * [[Gamebryo Model File (NIF)|Gamebryo Model File (NIF)]]
 * [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
 * [[Environmental Variables (EVF)|Environmental Variables (EVF)]]
