@@ -53,6 +53,7 @@ Welcome to the AphroditeServerWiki wiki!
 * NIF
 * WPF
 * SMF
+* NTF
 
 ## DAT Files
 ### DB
