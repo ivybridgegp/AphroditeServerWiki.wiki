@@ -53,7 +53,7 @@
 - [[SmPreset (SMP)]]
 - [[UmbraToolInfo (UIF)]]
 - [[Light Probe Cloud (LPF)]]
-- BLF
+- [[BeastLight (BLF)]]
 
 ## Effects
 - [[Gamebryo Model File (NIF)]]
