@@ -51,6 +51,7 @@
 - [[Area Maker (VMF)]]
 - [[Road Manager (LMF)]]
 - [[SmPreset (SMP)]]
+- [[UmbraToolInfo (UIF)]]
 
 ## Effects
 - [[Gamebryo Model File (NIF)]]
