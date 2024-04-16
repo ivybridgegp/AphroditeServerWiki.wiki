@@ -39,7 +39,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Spawn Files (SPW)|Spawn Files (SPW)]]
 * [[Track Path Node (TPN) File|Track Path Node (TPN) File]]
 * [[Light Probe Cloud (LPF)|Light Probe Cloud (LPF)]]
-* USM
+* [[Cinematic Files (USM)|Cinematic Files (USM)]]
 * [[World Property File (WPF)|World Property File (WPF)]]
 * BAT
 * [[Truevision TGA (TGA)|Truevision TGA (TGA)]]
@@ -124,7 +124,7 @@ Welcome to the AphroditeServerWiki wiki!
 * BAT
 * [[Shockwave Flash Movie (SWF)|Shockwave Flash Movie (SWF)]]
 * [[Scaleform GFx (GFX)|Scaleform GFx (GFX)]]
-* XML
+* [[Extensible Markup Language (XML)|Extensible Markup Language (XML)]]
 * [[PNG Image File (PNG)|PNG Image File (PNG)]]
 * [[Cinematic Files (USM)|Cinematic Files (USM)]]
 * EXE
