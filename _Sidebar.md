@@ -50,6 +50,7 @@
 - [[World Effect FX (WFF)]]
 - [[Area Maker (VMF)]]
 - [[Road Manager (LMF)]]
+- [[SmPreset (SMP)]]
 
 ## Effects
 - [[Gamebryo Model File (NIF)]]
