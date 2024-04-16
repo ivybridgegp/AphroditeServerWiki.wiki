@@ -33,6 +33,8 @@
 - [[Special Maneuver (SMF) File]]
 - [[World Property File (WPF)]]
 - [[Text File (TXT)]]
+- [[Config File (INI)]]
+- [[Extensible Markup Language (XML)]]
 
 ## Model Files
 - [[Kinematics File (KFM)]]
