@@ -52,6 +52,7 @@
 - [[Road Manager (LMF)]]
 - [[SmPreset (SMP)]]
 - [[UmbraToolInfo (UIF)]]
+- [[Light Probe Cloud (LPF)]]
 
 ## Effects
 - [[Gamebryo Model File (NIF)]]
