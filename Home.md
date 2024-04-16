@@ -146,7 +146,7 @@ Welcome to the AphroditeServerWiki wiki!
 * [[Text File (TXT)|Text File (TXT)]]
 * BLF
 * [[Extensible Markup Language (XML)|Extensible Markup Language (XML)]]
-* PPF
+* [[Project Files (PPF)|Project Files (PPF)]]
 * [[Bitmap Image (BMP)|Bitmap Image (BMP)]]
 * [[Tutorial Shoot Data (TSD)|Tutorial Shoot Data (TSD)]]
 
