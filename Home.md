@@ -90,7 +90,7 @@ Welcome to the AphroditeServerWiki wiki!
 * tome
 * UIF
 * [[Project Files (PPF)|Project Files (PPF)]]
-* NTF
+* [[NTF File|NTF File]]
 * SDF
 * [[Spawn Files (SPW)|Spawn Files (SPW)]]
 * [[World Effect FX (WFF)|World Effect FX (WFF)]]
